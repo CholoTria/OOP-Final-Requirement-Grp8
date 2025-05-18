@@ -2,18 +2,18 @@
 using System;
 using System.Linq;
 using System.Threading.Tasks;
-using EmployeeDirectory.Data;
-using EmployeeDirectory.Models;
+using EmployeeHub.Data;
+using EmployeeHub.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
-namespace EmployeeDirectory.Controllers
+namespace EmployeeHub.Controllers
 {
     public class EmployeesController : Controller
     {
-        private readonly EmployeeDirectoryContext _context;
+        private readonly EmployeeHubContext _context;
 
-        public EmployeesController(EmployeeDirectoryContext context)
+        public EmployeesController(EmployeeHubContext context)
         {
             _context = context;
         }

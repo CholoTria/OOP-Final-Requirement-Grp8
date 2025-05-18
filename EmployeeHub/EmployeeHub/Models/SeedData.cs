@@ -1,14 +1,14 @@
 ﻿// Models/SeedData.cs
-using EmployeeDirectory.Data;
-using EmployeeDirectory.Models;
+using EmployeeHub.Data;
+using EmployeeHub.Models;
 using System;
 using System.Linq;
 
-namespace EmployeeDirectory
+namespace EmployeeHub
 {
     public static class SeedData
     {
-        public static void Initialize(EmployeeDirectoryContext context)
+        public static void Initialize(EmployeeHubContext context)
         {
             if (!context.Employees.Any())
             {
