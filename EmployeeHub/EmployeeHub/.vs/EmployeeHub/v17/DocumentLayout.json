@@ -3,20 +3,12 @@
   "WorkspaceRootPath": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\views\\employees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:views\\employees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\views\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:views\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -27,16 +19,32 @@
       "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\data\\employeehubcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:data\\employeehubcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\employeehub.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:employeehub.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\views\\employees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:views\\employees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\views\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:views\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\data\\employeehubcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:data\\employeehubcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -49,14 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\views\\employees\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:views\\employees\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7A77FAF5-2C92-44A1-B337-0DC6B8F4FED9}|EmployeeHub.csproj|d:\\documents\\github\\oop-final-requirement-grp8\\employeehub\\employeehub\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -74,11 +74,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-05-19T01:20:15.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -91,20 +104,56 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ScaffoldingReadMe.txt",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\ScaffoldingReadMe.txt",
-              "RelativeDocumentMoniker": "ScaffoldingReadMe.txt",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\ScaffoldingReadMe.txt",
-              "RelativeToolTip": "ScaffoldingReadMe.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2025-05-18T12:05:12.206Z",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T13:11:17.06Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees\\Delete.cshtml",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Employees\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-18T11:49:38.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees\\Create.cshtml",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Create.cshtml",
+              "RelativeToolTip": "Views\\Employees\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-18T11:49:26.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T11:33:42.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
@@ -117,7 +166,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Employees\\Index.cshtml",
@@ -130,72 +179,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Edit.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employees\\Edit.cshtml",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Edit.cshtml",
-              "RelativeToolTip": "Views\\Employees\\Edit.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-05-18T11:49:54.863Z",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Controllers\\EmployeesController.cs*",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs*",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwBYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T05:20:30.2Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Details.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employees\\Details.cshtml",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Details.cshtml",
-              "RelativeToolTip": "Views\\Employees\\Details.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-05-18T11:49:43.084Z",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-18T05:19:52.272Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Delete.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employees\\Delete.cshtml",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Delete.cshtml",
-              "RelativeToolTip": "Views\\Employees\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-05-18T11:49:38.215Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Create.cshtml",
-              "RelativeDocumentMoniker": "Views\\Employees\\Create.cshtml",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Create.cshtml",
-              "RelativeToolTip": "Views\\Employees\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-05-18T11:49:26.448Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ApplicationUser.cs",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Models\\ApplicationUser.cs",
-              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Models\\ApplicationUser.cs",
-              "RelativeToolTip": "Models\\ApplicationUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-18T11:29:18.236Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
               "Title": "EmployeeHubContext.cs",
               "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Data\\EmployeeHubContext.cs",
               "RelativeDocumentMoniker": "Data\\EmployeeHubContext.cs",
@@ -203,33 +213,55 @@
               "RelativeToolTip": "Data\\EmployeeHubContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-10T11:22:12.431Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-05-10T11:22:12.431Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Program.cs*",
-              "RelativeToolTip": "Program.cs*",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 11,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-09T13:11:17.06Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-05-18T11:29:18.236Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Models\\Employee.cs",
-              "RelativeDocumentMoniker": "Models\\Employee.cs",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Models\\Employee.cs",
-              "RelativeToolTip": "Models\\Employee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-18T11:33:42.769Z",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees\\Details.cshtml",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Details.cshtml",
+              "RelativeToolTip": "Views\\Employees\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-18T11:49:43.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Employees\\Edit.cshtml",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Views\\Employees\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Employees\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-18T11:49:54.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeHub.csproj",
+              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\EmployeeHub.csproj",
+              "RelativeDocumentMoniker": "EmployeeHub.csproj",
+              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\EmployeeHub.csproj",
+              "RelativeToolTip": "EmployeeHub.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-09T13:20:39.11Z",
               "EditorCaption": ""
             },
             {
@@ -242,51 +274,7 @@
               "RelativeToolTip": "Models\\SeedData.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-18T11:34:10.132Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-18T05:19:52.272Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "EmployeeHub.csproj",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\EmployeeHub.csproj",
-              "RelativeDocumentMoniker": "EmployeeHub.csproj",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\EmployeeHub.csproj",
-              "RelativeToolTip": "EmployeeHub.csproj",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-05-09T13:20:39.11Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "EmployeesController.cs",
-              "DocumentMoniker": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Controllers\\EmployeesController.cs",
-              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
-              "ToolTip": "D:\\Documents\\GitHub\\OOP-Final-Requirement-Grp8\\EmployeeHub\\EmployeeHub\\Controllers\\EmployeesController.cs",
-              "RelativeToolTip": "Controllers\\EmployeesController.cs",
-              "ViewState": "AgIAAC4AAAAAAAAAAAAzwA8AAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-18T05:20:30.2Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-05-18T11:34:10.132Z"
             }
           ]
         }

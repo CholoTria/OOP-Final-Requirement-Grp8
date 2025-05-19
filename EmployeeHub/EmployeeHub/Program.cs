@@ -9,19 +9,26 @@ using EmployeeHub.Models;
 using Microsoft.AspNetCore.Identity; // Add this to resolve the 'UseSqlServer' method
 
 var builder = WebApplication.CreateBuilder(args);
-builder.Services.AddDbContext<EmployeeHubContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
-
-builder.Services.AddIdentity<ApplicationUser, IdentityRole>()
-    .AddEntityFrameworkStores<EmployeeHubContext>()
-    .AddDefaultTokenProviders();
-
-// Add services to the container.
-builder.Services.AddControllersWithViews();
 
 // Add DbContext with proper configuration
 builder.Services.AddDbContext<EmployeeHubContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("EmployeeDirectoryContext")));
+
+builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
+options.SignIn.RequireConfirmedAccount = true)
+    .AddEntityFrameworkStores<EmployeeHubContext>()
+    .AddDefaultTokenProviders();
+
+builder.Services.ConfigureApplicationCookie(options =>
+{
+    options.LoginPath = "/Identity/Account/Login";
+});
+
+
+builder.Services.AddRazorPages(); // Required for Identity UI
+
+// Add services to the container.
+builder.Services.AddControllersWithViews();
 
 var app = builder.Build();
 
@@ -59,5 +66,7 @@ app.UseAuthorization();
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}");
+
+app.MapRazorPages(); // Required to make the pages accessible
 
 app.Run();

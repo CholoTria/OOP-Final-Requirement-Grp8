@@ -4,6 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using EmployeeHub.Data;
 using EmployeeHub.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 
@@ -19,6 +20,7 @@ namespace EmployeeHub.Controllers
         }
 
         // GET: Employees
+        [Authorize]
         public async Task<IActionResult> Index(string searchString, string departmentFilter)
         {
             var employees = from e in _context.Employees
