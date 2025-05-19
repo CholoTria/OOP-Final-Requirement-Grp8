@@ -6,7 +6,9 @@ using Microsoft.Extensions.DependencyInjection; // Ensure this is included
 using Microsoft.Data.SqlClient; // Ensure this is included for SQL Server support
 using Microsoft.EntityFrameworkCore.SqlServer;
 using EmployeeHub.Models;
-using Microsoft.AspNetCore.Identity; // Add this to resolve the 'UseSqlServer' method
+using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.UI.Services;
+using EmployeeHub.Services; // Add this to resolve the 'UseSqlServer' method
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -15,7 +17,7 @@ builder.Services.AddDbContext<EmployeeHubContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("EmployeeDirectoryContext")));
 
 builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
-options.SignIn.RequireConfirmedAccount = true)
+options.SignIn.RequireConfirmedAccount = false)
     .AddEntityFrameworkStores<EmployeeHubContext>()
     .AddDefaultTokenProviders();
 
@@ -29,6 +31,8 @@ builder.Services.AddRazorPages(); // Required for Identity UI
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddTransient<IEmailSender, EmailSender>();
 
 var app = builder.Build();
 
