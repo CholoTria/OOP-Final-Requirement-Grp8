@@ -23,9 +23,14 @@ namespace EmployeeHub.Controllers
         [Authorize]
         public async Task<IActionResult> Index(string searchString, string departmentFilter)
         {
-            var employees = from e in _context.Employees
-                            select e;
+            // Get the current user's email
+            var userEmail = User.Identity?.Name;
 
+            // Start with only the current user's employees
+            var employees =  _context.Employees
+                .Where(e => e.UserEmail == userEmail);
+
+            // Filter by search
             if (!string.IsNullOrEmpty(searchString))
             {
                 employees = employees.Where(e =>
@@ -34,12 +39,14 @@ namespace EmployeeHub.Controllers
                     e.Email.Contains(searchString));
             }
 
+            // Filter by department
             if (!string.IsNullOrEmpty(departmentFilter))
             {
                 employees = employees.Where(e => e.Department == departmentFilter);
             }
 
             var departments = await _context.Employees
+                .Where(e => e.UserEmail == userEmail)
                 .Select(e => e.Department)
                 .Distinct()
                 .OrderBy(d => d)
@@ -81,6 +88,11 @@ namespace EmployeeHub.Controllers
         {
             if (ModelState.IsValid)
             {
+
+                var email = User.Identity?.Name;
+                employee.UserEmail = email;
+
+
                 _context.Add(employee);
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
