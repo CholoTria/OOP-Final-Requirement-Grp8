@@ -8,7 +8,7 @@ namespace EmployeeHub.Models
     public class Employee
     {
         public int Id { get; set; }
-        public string UserEmail { get; set; }
+        public string? UserEmail { get; set; }
 
         [Required(ErrorMessage = "First name is required")]
         [StringLength(50, MinimumLength = 2, ErrorMessage = "First name must be between 2-50 characters")]

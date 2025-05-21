@@ -12,21 +12,28 @@
             <h2>Create a new account.</h2>
             <hr />
             <div asp-validation-summary="ModelOnly" class="text-danger" role="alert"></div>
-            <div class="form-floating mb-3">
-                <input asp-for="Input.Email" class="form-control" autocomplete="username" aria-required="true" placeholder="name@example.com" />
+            <div class="form-group">
                 <label asp-for="Input.Email">Email</label>
+                <input asp-for="Input.Email" class="form-control" autocomplete="username" aria-required="true" placeholder="name@example.com" />
                 <span asp-validation-for="Input.Email" class="text-danger"></span>
             </div>
-            <div class="form-floating mb-3">
-                <input asp-for="Input.Password" class="form-control" autocomplete="new-password" aria-required="true" placeholder="password" />
+            <div class="form-group">
                 <label asp-for="Input.Password">Password</label>
+                <div class="input-group">
+                    <input asp-for="Input.Password" class="form-control" autocomplete="new-password" aria-required="true" id="passwordInput" />
+                    <button type="button" class="btn btn-outline-secondary" onclick="togglePassword(this)">Show</button>
+                </div>
                 <span asp-validation-for="Input.Password" class="text-danger"></span>
             </div>
-            <div class="form-floating mb-3">
-                <input asp-for="Input.ConfirmPassword" class="form-control" autocomplete="new-password" aria-required="true" placeholder="password" />
+            <div class="form-group">
                 <label asp-for="Input.ConfirmPassword">Confirm Password</label>
+                <div class="input-group">
+                    <input asp-for="Input.ConfirmPassword" class="form-control" autocomplete="new-password" aria-required="true" id="confirmPasswordInput" />
+                    <button type="button" class="btn btn-outline-secondary" onclick="toggleConfirmPassword(this)">Show</button>
+                </div>
                 <span asp-validation-for="Input.ConfirmPassword" class="text-danger"></span>
             </div>
+            <br>
             <button id="registerSubmit" type="submit" class="w-100 btn btn-lg btn-primary">Register</button>
         </form>
     </div>
@@ -58,10 +65,35 @@
                     </form>
                 }
             }
+            <p>Caution: This project only displays basic log-in/register functionalities. It doesn't have email confirmation nor the ability to change passwords yet.</p>
         </section>
     </div>
 </div>
 
 @section Scripts {
     <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        function togglePassword(button) {
+            const passwordInput = document.getElementById("passwordInput");
+            if (passwordInput.type === "password") {
+                passwordInput.type = "text";
+                button.textContent = "Hide";
+            } else {
+                passwordInput.type = "password";
+                button.textContent = "Show";
+            }
+        }
+
+        function toggleConfirmPassword(button) {
+            const confirmPasswordInput = document.getElementById("confirmPasswordInput")
+            if (confirmPasswordInput.type === "password") {
+                confirmPasswordInput.type = "text";
+                button.textContent = "Hide";
+            } else {
+                confirmPasswordInput.type = "password";
+                button.textContent = "Show";
+            }
+        }
+    </script>
 }

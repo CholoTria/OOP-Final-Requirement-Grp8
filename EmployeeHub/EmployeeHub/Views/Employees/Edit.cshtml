@@ -1,4 +1,5 @@
 ﻿@model EmployeeHub.Models.Employee
+@Html.ValidationSummary(true, "", new { @class = "text-danger" })
 
 @{
     ViewData["Title"] = "Edit Employee";
@@ -9,7 +10,7 @@
 <hr />
 <div class="row">
     <div class="col-md-6">
-        <form asp-action="Edit">
+        <form asp-action="Edit" method="post">
             <div asp-validation-summary="ModelOnly" class="text-danger"></div>
             
             <!-- Same form groups as Create.cshtml -->

@@ -86,17 +86,25 @@ namespace EmployeeHub.Controllers
         [ValidateAntiForgeryToken]
         public async Task<IActionResult> Create([Bind("Id,FirstName,LastName,Department,Position,Email,PhoneNumber,HireDate,Salary")] Employee employee)
         {
+            employee.UserEmail = User.Identity.Name!;
+
             if (ModelState.IsValid)
             {
-
-                var email = User.Identity?.Name;
-                employee.UserEmail = email;
 
 
                 _context.Add(employee);
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
+
+            foreach (var state in ModelState)
+            {
+                foreach (var error in state.Value.Errors)
+                {
+                    Console.WriteLine($"Field: {state.Key}, Error: {error.ErrorMessage}");
+                }
+            }
+
             return View(employee);
         }
 
@@ -113,15 +121,16 @@ namespace EmployeeHub.Controllers
             {
                 return NotFound();
             }
+
             return View(employee);
         }
 
         // POST: Employees/Edit/5
         [HttpPost]
         [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Edit(int id, [Bind("Id,FirstName,LastName,Department,Position,Email,PhoneNumber,HireDate,Salary")] Employee employee)
+        public async Task<IActionResult> Edit(int id, [Bind("Id,FirstName,LastName,Department,Position,Email,PhoneNumber,HireDate,Salary")] Employee updatedEmployee)
         {
-            if (id != employee.Id)
+            if (id != updatedEmployee.Id)
             {
                 return NotFound();
             }
@@ -130,12 +139,22 @@ namespace EmployeeHub.Controllers
             {
                 try
                 {
-                    _context.Update(employee);
+                    var existingEmployee = await _context.Employees.FindAsync(id);
+                    if (existingEmployee == null)
+                    {
+                        return NotFound();
+                    }
+
+                    // Preserve the original UserEmail
+                    updatedEmployee.UserEmail = existingEmployee.UserEmail;
+
+                    // Update the existing entity with new values
+                    _context.Entry(existingEmployee).CurrentValues.SetValues(updatedEmployee);
                     await _context.SaveChangesAsync();
                 }
                 catch (DbUpdateConcurrencyException)
                 {
-                    if (!EmployeeExists(employee.Id))
+                    if (!EmployeeExists(updatedEmployee.Id))
                     {
                         return NotFound();
                     }
@@ -146,7 +165,7 @@ namespace EmployeeHub.Controllers
                 }
                 return RedirectToAction(nameof(Index));
             }
-            return View(employee);
+            return View(updatedEmployee);
         }
 
         // GET: Employees/Delete/5
